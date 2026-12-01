@@ -111,3 +111,7 @@ D: 21
 * S - data member name missing -1
 * T - with non-strings, there is no need to add an extra element as the arrays are not null terminated nmd
 * U - logic error, with parallel arrays same index indicates related data.  This typically means that processing these arrays uses a single indexing variable as you want to access related data at the same time -2
+* V - when looping through array, that is filled from element 0, you don't always fill the array to capacity.  Thus, loops should be iterating to total number of values stored, not capacity -1
+* W - capacity is how many... it is indexed from 0 to (capacity-1) but array is declared according to capacity, not its indexing -1
+* X - data members must be declared on separate lines.  Cannot be comma separated -1
+* 
