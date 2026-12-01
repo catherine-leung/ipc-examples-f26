@@ -87,3 +87,27 @@ D: 21
   * Intro to Walkthroughs: https://youtu.be/L-Ef-lGnjTQ?si=RazKhb6FZuuc8py0
   * Walkthroughs with Functions: https://youtu.be/6AyqeHRNLBE?si=o0UIM_3Yo1qc8ioI
   * Walkthroughs with arrays: https://youtu.be/i1FQGa7UtvM?si=rjHUJFqlN8KuhbaX
+ 
+# Quiz 5:
+
+* A - these arrays are parallel which means they must have same capacity -1
+* B - this is a null terminated string, thus the capacity must be 1 higher than maximum expected number of characters -1
+* C - Multiple returns violate SESE (single entry - single exit) principle.  This needs to be avoided! Make sure you don't do this. -2
+* D - Logical error, by putting the return inside the loop, it will exit function immediately on first encounter of this return and it won't complete the iteration through array. -1
+* E - missing prototype.  nmd this time, but remember to put it in if it is not printed.
+* F - For a data member that is a struct, we often don't want pointers as it would not create memory to store the information of the inner struct.  We want an actual instance of a struct -1
+* G - return missing -1
+* H - a single instance of a struct is not an array of 1.. just declare an instance of it -1
+* I - arrays must be declared with a capacity -1
+* J - this requires access through the instance of a struct -1
+* K - logic error, the existence of this else will reset your count.  You simply don't want to count if the condition is false.. not reset count.  -1
+* L - unless spec specifically says print or read, any use of printf/scanf is likely to be in error -1
+* M - use of p->datamember is to replace use of dereference operator and the required bracketting to fix order of operators.  It is either `p->datamember` or `*(p).datamember`. the -> form is always preferred.  the other form is correct.. but yucky. -1/2
+* N - the argument is a pointer so you use -> to access a datamember.  However, to access the inner struct's datamember you want . because p->somestruct is a struct not a pointer to a struct. -1
+* O - as this is about access, knowing types is important here.  -> for pointers, . for actual members. this is not clear/wrong in your solution -1
+* P - while not wrong, this variable never changes, so testing it over and over is redundant and inefficient.  nmd
+* Q - inner struct was not correctly declared -1
+* R - This is not correct declaration for a parallel array -1
+* S - data member name missing -1
+* T - with non-strings, there is no need to add an extra element as the arrays are not null terminated nmd
+* U - logic error, with parallel arrays same index indicates related data.  This typically means that processing these arrays uses a single indexing variable as you want to access related data at the same time -2
