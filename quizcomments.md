@@ -103,7 +103,7 @@ D: 21
 * K - logic error, the existence of this else will reset your count.  You simply don't want to count if the condition is false.. not reset count.  -1
 * L - unless spec specifically says print or read, any use of printf/scanf is likely to be in error -1
 * M - use of p->datamember is to replace use of dereference operator and the required bracketting to fix order of operators.  It is either `p->datamember` or `*(p).datamember`. the -> form is always preferred.  the other form is correct.. but yucky. -1/2
-* N - the argument is a pointer so you use -> to access a datamember.  However, to access the inner struct's datamember you want . because p->somestruct is a struct not a pointer to a struct. -1
+* N - the argument is a pointer so you use -> to access a datamember.  However, to access the inner struct's datamember you want .` p->innerstructname.innerstrucmember` -1
 * O - as this is about access, knowing types is important here.  -> for pointers, . for actual members. this is not clear/wrong in your solution -1
 * P - while not wrong, this variable never changes, so testing it over and over is redundant and inefficient.  nmd
 * Q - inner struct was not correctly declared -1
